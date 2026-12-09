@@ -127,7 +127,7 @@ Contact: fath.dev.777@gmail.com
 
 | 항목 | 규격 | 파일 |
 | --- | --- | --- |
-| 앱 아이콘 | 512×512 PNG(32비트) | `store/graphics/icon.png` (확정 A4 — 주황 벽 안 가로 객실 창) |
+| 앱 아이콘 | 512×512 PNG(32비트) | `store/graphics/icon.png` (확정 V1 — 차콜 벽 · 커튼 · 커튼레일 · 창틀 안쪽 주황 선) |
 | 그래픽 이미지 | 1024×500 PNG | `store/graphics/feature-2-window.png` (추천) |
 | 휴대전화 스크린샷 | 2~8장, 긴 변 ≤ 짧은 변 × 2 | `store/screenshots/01~08-*.png` — 에뮬레이터 실제 캡처 1080×2160(1:2). 데모 기록으로 찍었고, 결제 화면은 데모 가격이라 넣지 않았다 |
 
