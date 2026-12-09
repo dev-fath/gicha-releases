@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed matte charcoal background -->
+  <rect width="512" height="512" fill="#121212"/>
+
+  <!-- Central paper train ticket rotated -8 degrees inside the 66% safe zone -->
+  <g transform="rotate(-8 256 256)">
+    <!-- Warm off-white paper ticket (#EDE8DF) with 2px corner radius -->
+    <rect x="131" y="182" width="250" height="148" rx="4" ry="4" fill="#EDE8DF"/>
+
+    <!-- Short thick dark line with arrow shape suggesting "A -> B" (#2A2A2A) -->
+    <path d="M 164 236 L 266 236" fill="none" stroke="#2A2A2A" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 248 218 L 270 236 L 248 254" fill="none" stroke="#2A2A2A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Round punched hole showing the charcoal background (#121212) through the paper -->
+    <circle cx="176" cy="286" r="16" fill="#121212"/>
+
+    <!-- Small burnt-orange (#D94E1F) circular stamp outline next to the hole (just a ring, no text) -->
+    <circle cx="326" cy="276" r="24" fill="none" stroke="#D94E1F" stroke-width="7"/>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>집중열차 개인정보처리방침</title>
+<meta name="description" content="집중열차 - Focus Train 개인정보처리방침. 운영 서버 · 회원가입 · 광고 · 분석 도구가 없고, 승차 기록은 기기에만 저장합니다.">
+<link rel="alternate" hreflang="en" href="https://dev-fath.github.io/gicha-releases/en/privacy.html">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="brand" href="./" style="text-decoration:none"><img src="img/icon.png" width="28" height="28" alt="">집중열차</a>
+    <a class="lang" href="en/privacy.html" hreflang="en" lang="en">English</a>
+  </nav>
+</div>
+<main class="doc">
+  <h1>개인정보처리방침</h1>
+  <p class="date">집중열차 - Focus Train (<code>io.github.devfath.gicha</code>) · 시행일 <span class="mono">2026-12-10</span></p>
+  <p class="summary">집중열차는 운영 서버 · 회원가입 · 광고 · 분석 도구가 없는 앱이에요. 승차 기록은 모두 이 기기에만 저장되고, 개발자에게 전송되지 않아요.</p>
+  <p>그래서 개발자가 모으거나 볼 수 있는 개인정보는 없어요. 결제만은 Google Play 를 거치므로, 아래 「결제」 에 적은 정보를 Google 이 처리해요.</p>
+
+  <h2>기기 안에만 저장하는 것</h2>
+  <ul>
+    <li>승차 기록 — 날짜, 출발역 · 도착역, 열차 · 좌석, 집중한 시간, 중간역 하차 여부</li>
+    <li>칠한 노선 구간, 도착 승차권 · 도장</li>
+    <li>설정 — 출발 연출 · 소리 켜짐 여부, 고른 창밖 풍경 등</li>
+    <li>이용권을 샀는지 여부(구매 확인 결과)</li>
+  </ul>
+  <p>이 기록은 앱을 지우면 함께 지워져요. 앱이 다른 곳에 따로 백업하지 않아요.</p>
+
+  <h2>시간표 데이터</h2>
+  <p>열차 시간표는 앱을 만들 때 미리 받아 앱 안에 넣어 두었어요. 앱을 쓰는 동안 시간표를 찾으려고 인터넷에 접속하지 않아요. 고른 역 · 노선은 기기 밖으로 나가지 않아요.</p>
+
+  <h2>결제 (Google Play)</h2>
+  <ul>
+    <li>평생 이용권 · 연 구독은 Google Play 결제로만 팔아요. 카드 번호 같은 결제 정보는 Google 이 처리하고, 개발자는 받지 않아요.</li>
+    <li>앱은 구매 · 구독이 유효한지를 기기의 Google Play 스토어 앱을 통해 확인해요. 이때 Google 은 주문 번호 · 상품 · 구매 시각 같은 정보를 처리하며, 이는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 따라요.</li>
+    <li>개발자는 Play Console 에서 주문 번호 · 상품 · 금액 · 국가 같은 판매 기록을 볼 수 있어요. 이 기록은 환불 · 문의 처리와 세금 신고에만 써요.</li>
+    <li>구독은 Google Play 앱 › 결제 및 정기 결제에서 언제든 해지할 수 있어요.</li>
+  </ul>
+
+  <h2>권한</h2>
+  <ul>
+    <li><b>알림</b> (<code>POST_NOTIFICATIONS</code>) — 도착 시각에 알림을 한 번 띄우려고, 처음 승차할 때 물어봐요. 기기가 스스로 띄우는 예약 알림이고, 밖에서 보내는 푸시가 아니에요. 허용하지 않아도 앱은 그대로 쓸 수 있어요.</li>
+    <li><b>부팅 완료 수신</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — 승차 중에 휴대폰을 다시 켜도 도착 알림이 사라지지 않게 예약을 되살려요.</li>
+    <li><b>Google Play 결제</b> (<code>com.android.vending.BILLING</code>) — 이용권 구매와 구매 확인에만 써요.</li>
+    <li>위치 · 연락처 · 카메라 · 사진 · 마이크 권한은 쓰지 않아요.</li>
+  </ul>
+  <p>앱이 직접 인터넷으로 보내는 정보는 없어요. 기기 밖으로 나가는 통신은 위 결제 확인뿐이고, 이는 Google Play 스토어 앱이 Google 과 주고받아요.</p>
+
+  <h2>쓰지 않는 것</h2>
+  <p>광고, 회원가입 · 로그인, 운영 서버, 분석 도구, 크래시 수집 도구를 쓰지 않아요. 개인정보를 제3자에게 팔거나 넘기지 않아요.</p>
+
+  <h2>어린이</h2>
+  <p>집중열차는 나이와 관계없이 개인정보를 모으지 않아요.</p>
+
+  <h2>바뀔 때</h2>
+  <p>분석 도구를 넣는 등 이 방침이 바뀌면 앱 업데이트 전에 이 페이지를 고치고 위의 시행일을 새로 적어요.</p>
+
+  <h2>문의</h2>
+  <p>궁금한 점은 <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a> 으로 보내 주세요.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed matte charcoal background -->
+  <rect width="512" height="512" fill="#121212"/>
+
+  <!-- Ahead part of the route (darker grey) -->
+  <path d="M 322 258 L 376 356" fill="none" stroke="#4A4A4A" stroke-width="28" stroke-linecap="round"/>
+
+  <!-- Travelled part of the route (off-white, one gentle bend) -->
+  <path d="M 136 156 L 232 156 Q 268 156 286 192 L 322 258" fill="none" stroke="#EDEDED" stroke-width="28" stroke-linecap="round"/>
+
+  <!-- Start station: hollow square near upper-left -->
+  <rect x="116" y="136" width="40" height="40" rx="4" fill="#121212" stroke="#EDEDED" stroke-width="12"/>
+
+  <!-- Two small round intermediate station dots -->
+  <circle cx="216" cy="156" r="14" fill="#EDEDED" stroke="#121212" stroke-width="5"/>
+  <circle cx="280" cy="186" r="14" fill="#EDEDED" stroke="#121212" stroke-width="5"/>
+
+  <!-- Larger solid burnt-orange dot two-thirds along the line ("train is here now") -->
+  <circle cx="322" cy="258" r="26" fill="#D94E1F" stroke="#121212" stroke-width="6"/>
+</svg>
