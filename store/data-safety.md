@@ -1,6 +1,6 @@
 # 데이터 보안 양식 답 초안
 
-Play Console › 정책 › 앱 콘텐츠 › 데이터 보안. 근거: dev-fath/gicha 코드(2026-12-09, t5 반영). 출시 빌드의 **병합된** 매니페스트 권한은 `POST_NOTIFICATIONS` · `RECEIVE_BOOT_COMPLETED` · `com.android.vending.BILLING` · `VIBRATE` · `INTERNET` · `ACCESS_NETWORK_STATE`(+ 앱 내부용 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`). `INTERNET` · `ACCESS_NETWORK_STATE` 는 Play 결제 라이브러리(의존하는 `com.google.android.datatransport`)가, `VIBRATE` 는 `flutter_local_notifications` 가 넣는다. `WAKE_LOCK` 은 없다(화면 꺼짐 방지는 창 플래그). 의존성은 `shared_preferences` · `flutter_local_notifications` · `timezone` · `in_app_purchase` · `audioplayers` · `wakelock_plus` · `package_info_plus` · `url_launcher`(분석 · 광고 · 크래시 SDK 없음).
+Play Console › 정책 › 앱 콘텐츠 › 데이터 보안. 근거: dev-fath/gicha 코드(2026-12-09, t5 반영). 출시 빌드의 **병합된** 매니페스트 권한은 `POST_NOTIFICATIONS` · `USE_EXACT_ALARM` · `SCHEDULE_EXACT_ALARM`(`maxSdkVersion=32`) · `RECEIVE_BOOT_COMPLETED` · `com.android.vending.BILLING` · `VIBRATE` · `INTERNET` · `ACCESS_NETWORK_STATE`(+ 앱 내부용 `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`). `INTERNET` · `ACCESS_NETWORK_STATE` 는 Play 결제 라이브러리(의존하는 `com.google.android.datatransport`)가, `VIBRATE` 는 `flutter_local_notifications` 가 넣는다. `WAKE_LOCK` 은 없다(화면 꺼짐 방지는 창 플래그). 의존성은 `shared_preferences` · `flutter_local_notifications` · `timezone` · `in_app_purchase` · `audioplayers` · `wakelock_plus` · `package_info_plus` · `url_launcher`(분석 · 광고 · 크래시 SDK 없음).
 
 ## 개요 질문
 
@@ -17,7 +17,7 @@ Play Console › 정책 › 앱 콘텐츠 › 데이터 보안. 근거: dev-fath
   Google 안내: 결제 서비스가 사용자에게서 직접 받고 앱이 그 정보에 접근하지 않는 결제 데이터는 신고하지 않아도 된다 — [데이터 보안 섹션 도움말](https://support.google.com/googleplay/android-developer/answer/10787469) 의 결제 서비스 FAQ, [앱의 데이터 사용 신고](https://developer.android.com/privacy-and-security/declare-data-use).
 - 결제 라이브러리의 `INTERNET` · `ACCESS_NETWORK_STATE`: 앱 코드가 쓰는 권한이 아니다. 라이브러리가 결제 확인을 위해 Google 과 통신한다. 라이브러리가 따로 진단 기록을 Google 로 보내는지는 공식 문서에서 확인하지 못했다 — Play Console 양식을 채울 때 Play 결제 라이브러리 안내가 바뀌었는지 한 번 더 본다.
 - 설정의 링크(개인정보처리방침 · 데이터 출처)는 `url_launcher` 로 기기 브라우저를 연다. 앱이 보내는 데이터는 없다.
-- 도착 알림은 기기 안 예약 알림(`flutter_local_notifications`)이고, 푸시 토큰 · FCM 을 쓰지 않는다.
+- 도착 알림은 기기 안 예약 알림(`flutter_local_notifications`, 정확 알람이 막히면 앱의 `AlarmManager.setWindow`)이고, 푸시 토큰 · FCM 을 쓰지 않는다. 정확한 알람 권한(`USE_EXACT_ALARM` · `SCHEDULE_EXACT_ALARM`)은 시각 예약일 뿐 데이터를 모으거나 보내지 않는다 — 데이터 보안 양식과 상관없고, 앱 콘텐츠의 「정확한 알람」 신고는 따로 한다(dev-fath/gicha `docs/DECISIONS.md` 58).
 - 시간표는 빌드 때 앱 안 데이터 파일로 넣는다. 앱이 TAGO · GTFS 서버를 부르지 않고, API 키도 앱에 없다(`tool/kr/build_kr.py` 주석).
 
 ## 다시 볼 때 — 이 중 하나라도 생기면 「수집 있음」 으로 바뀔 수 있다
