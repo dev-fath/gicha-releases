@@ -35,3 +35,4 @@
 19. PR 로만 두고 머지하지 않는다. Pages 는 머지 뒤 `https://dev-fath.github.io/gicha-releases/` 에 뜬다.
 20. Play 링크 자리는 「Google Play · 곧 출시」(누를 수 없음). 출시되면 `docs/index.html` · `docs/en/index.html` 의 주석 속 링크로 바꾼다.
 21. 앱 아이콘은 오너가 **A4(주황 벽 · 가로 객실 창)** 로 확정했다(2026-12-09). `store/graphics/icon.png` · `docs/img/icon.png` · `docs/img/apple-touch-icon.png`. 첫 후보 A · B · C 파일은 기록으로 남겼다.
+22. **처리방침 · 데이터 보안에 정확한 알람 권한을 더했다(2026-12-09)** — 앱이 도착 알림을 정시에 보내려고 `USE_EXACT_ALARM`(13+) · `SCHEDULE_EXACT_ALARM`(12 · 12L, `maxSdkVersion=32`)을 쓴다(dev-fath/gicha #7, `docs/DECISIONS.md` 58). 시행일은 출시 전이라 그대로 2026-12-10. 등록정보는 이미 타이머 · 도착 알림을 설명해 Play 정책의 「핵심 기능을 설명에 드러낼 것」 을 채운다 — 고치지 않았다. Play Console › 앱 콘텐츠 › 정확한 알람 신고는 오너가 한다.

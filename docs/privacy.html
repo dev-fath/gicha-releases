@@ -50,6 +50,7 @@
   <h2>권한</h2>
   <ul>
     <li><b>알림</b> (<code>POST_NOTIFICATIONS</code>) — 도착 시각에 알림을 한 번 띄우려고, 처음 승차할 때 물어봐요. 기기가 스스로 띄우는 예약 알림이고, 밖에서 보내는 푸시가 아니에요. 허용하지 않아도 앱은 그대로 쓸 수 있어요.</li>
+    <li><b>정확한 알람</b> (<code>USE_EXACT_ALARM</code> · Android 12 에서는 <code>SCHEDULE_EXACT_ALARM</code>) — 집중 시간이 끝나는 도착 시각에 알림을 늦지 않게 띄우려고 써요. 기기 안에서 시각만 예약하고, 따로 묻지 않아요. 매일 출발 알림에는 쓰지 않아요.</li>
     <li><b>부팅 완료 수신</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — 승차 중에 휴대폰을 다시 켜도 도착 알림이 사라지지 않게 예약을 되살려요.</li>
     <li><b>Google Play 결제</b> (<code>com.android.vending.BILLING</code>) — 이용권 구매와 구매 확인에만 써요.</li>
     <li><b>인터넷 · 네트워크 상태</b> (<code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code>) — 앱이 직접 쓰지 않아요. Google Play 결제 라이브러리가 결제 확인을 위해 Google 과 통신하려고 함께 넣는 권한이에요.</li>

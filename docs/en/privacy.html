@@ -50,6 +50,7 @@
   <h2>Permissions</h2>
   <ul>
     <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — asked on your first ride, to show one notification at your arrival time. It is a scheduled local notification, not a push from a server. The app works without it.</li>
+    <li><b>Exact alarms</b> (<code>USE_EXACT_ALARM</code>; <code>SCHEDULE_EXACT_ALARM</code> on Android 12) — so the arrival notification shows on time when your focus session ends. It only schedules a time on the device and is not asked for separately. The daily reminder does not use it.</li>
     <li><b>Run at startup</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — restores the arrival notification if you restart the phone during a ride.</li>
     <li><b>Google Play billing</b> (<code>com.android.vending.BILLING</code>) — used only to buy a pass and to check purchases.</li>
     <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — not used by the app itself. The Google Play Billing Library adds them so it can talk to Google to check purchases.</li>
