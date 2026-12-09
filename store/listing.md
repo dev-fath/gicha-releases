@@ -127,7 +127,7 @@ Contact: fath.dev.777@gmail.com
 
 | 항목 | 규격 | 파일 |
 | --- | --- | --- |
-| 앱 아이콘 | 512×512 PNG(32비트) | `store/graphics/icon-a-window.png` (추천) |
+| 앱 아이콘 | 512×512 PNG(32비트) | `store/graphics/icon.png` (확정 A4 — 주황 벽 안 가로 객실 창) |
 | 그래픽 이미지 | 1024×500 PNG | `store/graphics/feature-2-window.png` (추천) |
 | 휴대전화 스크린샷 | 최소 2장, 9:16 권장 | 구현 캡처가 나오면 넣는다 — 지금 `docs/img/shot-*.webp` 는 확정 시안(t4) 이라 스토어에 올리지 않는다 |
 

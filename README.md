@@ -17,5 +17,5 @@
 | `store/listing.md` | Play 등록정보(제목 · 짧은 · 자세한 설명 ko/en, 카테고리) |
 | `store/content-rating.md` · `store/data-safety.md` | 콘텐츠 등급 · 데이터 보안 양식 답 초안 |
 | `store/release-notes.md` | 출시 노트 초안 |
-| `store/graphics/` | 아이콘 3안 · 그래픽 이미지 2안 · 레퍼런스 · 추천 |
+| `store/graphics/` | 확정 아이콘(`icon.png`, A4) · 그래픽 이미지 2안 · 첫 후보 기록 |
 | `store/check_lengths.py` | Play 글자 수 한도 확인 — `python3 store/check_lengths.py` |
