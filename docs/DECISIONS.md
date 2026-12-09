@@ -34,3 +34,4 @@
 18. 이 저장소의 기본 브랜치는 `main` 이 아니라 **`root`** 다. Pages 원본은 `root` 브랜치 `/docs` 로 잡는다(지시의 「main」 을 기본 브랜치로 해석).
 19. PR 로만 두고 머지하지 않는다. Pages 는 머지 뒤 `https://dev-fath.github.io/gicha-releases/` 에 뜬다.
 20. Play 링크 자리는 「Google Play · 곧 출시」(누를 수 없음). 출시되면 `docs/index.html` · `docs/en/index.html` 의 주석 속 링크로 바꾼다.
+21. 앱 아이콘은 오너가 **A4(주황 벽 · 가로 객실 창)** 로 확정했다(2026-12-09). `store/graphics/icon.png` · `docs/img/icon.png` · `docs/img/apple-touch-icon.png`. 첫 후보 A · B · C 파일은 기록으로 남겼다.
