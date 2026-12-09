@@ -58,11 +58,11 @@ Pick a real high-speed train. Its ride time becomes your focus timer.
 · 최근 30일 기록
 
 ■ 평생 이용권 — 한 번 사면 계속
-· 해외 고속철도: 스페인 AVE, 독일 ICE, 프랑스 TGV, 파리–밀라노
-· 창밖 풍경 묶음(계절 · 시간대 · 날씨)
-· 주행음 갈래와 차내 안내 방송
-· 전체 기록과 노선별 · 요일별 통계
-· 승차권 꾸밈
+· 해외 고속철도: 스페인, 독일, 프랑스, 파리–모단(파리–밀라노 노선의 프랑스 구간)
+· 창밖 풍경 묶음(준비 중 — 나오면 함께 열려요)
+· 주행음 갈래: 터널 주행음, 창에 비
+· 전체 기록과 주 · 월 · 노선별 · 시간대별 통계
+· 승차권 꾸밈: 종이 · 도장 · 펀칭
 같은 내용을 1년 단위로 쓰는 연 구독도 있어요.
 
 처음 켤 때 결제 화면을 띄우지 않고, 집중하는 동안에는 광고도 결제 권유도 없어요.
@@ -103,11 +103,11 @@ Finished segments are painted on the route map and your ticket gets a date stamp
 · Last 30 days of history
 
 ■ Lifetime pass — pay once
-· Overseas high-speed rail: Spain AVE, Germany ICE, France TGV, Paris–Milan
-· Window scenery packs (seasons, time of day, weather)
-· More train sounds and on-board announcements
-· Full history with stats by route and weekday
-· Ticket styles
+· Overseas high-speed rail: Spain, Germany, France, Paris–Modane (the French part of Paris–Milan)
+· Window scenery packs (coming later — included when ready)
+· More train sounds: tunnel run, rain on the window
+· Full history with weekly, monthly, route and time-of-day stats
+· Ticket styles: paper, stamp, punch
 A yearly subscription with the same content is also available.
 
 No paywall on first launch, and no ads or upsells while you focus.
@@ -129,6 +129,6 @@ Contact: fath.dev.777@gmail.com
 | --- | --- | --- |
 | 앱 아이콘 | 512×512 PNG(32비트) | `store/graphics/icon.png` (확정 A4 — 주황 벽 안 가로 객실 창) |
 | 그래픽 이미지 | 1024×500 PNG | `store/graphics/feature-2-window.png` (추천) |
-| 휴대전화 스크린샷 | 최소 2장, 9:16 권장 | 구현 캡처가 나오면 넣는다 — 지금 `docs/img/shot-*.webp` 는 확정 시안(t4) 이라 스토어에 올리지 않는다 |
+| 휴대전화 스크린샷 | 2~8장, 긴 변 ≤ 짧은 변 × 2 | `store/screenshots/01~08-*.png` — 에뮬레이터 실제 캡처 1080×2160(1:2). 데모 기록으로 찍었고, 결제 화면은 데모 가격이라 넣지 않았다 |
 
 후보 · 레퍼런스 · 추천 이유는 `store/graphics/README.md`.

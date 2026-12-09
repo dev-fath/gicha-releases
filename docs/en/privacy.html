@@ -52,9 +52,11 @@
     <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — asked on your first ride, to show one notification at your arrival time. It is a scheduled local notification, not a push from a server. The app works without it.</li>
     <li><b>Run at startup</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — restores the arrival notification if you restart the phone during a ride.</li>
     <li><b>Google Play billing</b> (<code>com.android.vending.BILLING</code>) — used only to buy a pass and to check purchases.</li>
+    <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — not used by the app itself. The Google Play Billing Library adds them so it can talk to Google to check purchases.</li>
+    <li><b>Vibration</b> (<code>VIBRATE</code>) — added by the notification library so the arrival notification can vibrate, depending on your device settings.</li>
     <li>No location, contacts, camera, photos or microphone permissions.</li>
   </ul>
-  <p>The app itself sends nothing over the internet. The only communication leaving the device is the purchase check above, carried out between the Google Play Store app and Google.</p>
+  <p>The app itself sends nothing over the internet. The only communication leaving the device is the purchase check above, carried out between Google and the Google Play Billing Library / Google Play Store app. Tapping the privacy policy or data source links in Settings opens your browser.</p>
 
   <h2>What we do not use</h2>
   <p>No ads, no sign-up or login, no server, no analytics, no crash reporting tools. We never sell or hand personal information to third parties.</p>
