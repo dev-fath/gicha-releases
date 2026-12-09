@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>집중열차 - Focus Train</title>
+<meta name="description" content="고속철도 실제 시간표로 집중 시간을 정하는 안드로이드 앱. 목적지를 고르면 그 열차가 걸리는 시간만큼 창밖을 보며 집중해요.">
+<link rel="canonical" href="https://dev-fath.github.io/gicha-releases/">
+<link rel="alternate" hreflang="ko" href="https://dev-fath.github.io/gicha-releases/">
+<link rel="alternate" hreflang="en" href="https://dev-fath.github.io/gicha-releases/en/">
+<meta property="og:title" content="집중열차 - Focus Train">
+<meta property="og:description" content="서울에서 부산까지 2시간 38분. 고속철도 실제 시간표로 거는 집중 타이머.">
+<meta property="og:image" content="https://dev-fath.github.io/gicha-releases/img/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121212">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="top">
+    <span class="brand"><img src="img/icon.png" width="28" height="28" alt="">집중열차</span>
+    <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>집중열차</h1>
+      <p class="sub mono">Focus Train</p>
+      <p class="lead">목적지를 고르면, 그 고속열차가 실제로 걸리는 시간만큼 집중해요. 서울에서 부산까지 <span class="mono">2h 38m</span>.</p>
+      <div class="get">
+        <!-- Play 링크 자리: 출시되면 span 을 아래 a 로 바꾼다
+        <a class="btn" href="https://play.google.com/store/apps/details?id=io.github.devfath.gicha">Google Play 에서 받기</a> -->
+        <span class="btn is-off" aria-disabled="true">Google Play · 곧 출시</span>
+      </div>
+      <p class="facts mono">안드로이드 · 회원가입 없음 · 광고 없음</p>
+    </div>
+    <figure class="hero-shot">
+      <img src="img/shot-3.webp" srcset="img/shot-3-sm.webp 390w, img/shot-3.webp 780w" sizes="(min-width: 860px) 320px, min(300px, 76vw)"
+        width="780" height="1830" alt="승차 중 화면 — 객실 창 너머로 맑은 낮의 들판과 산, 아래에 남은 시간 01:46:08 과 「다음 역 대전 · 8분」" fetchpriority="high">
+    </figure>
+  </header>
+
+  <section class="board" aria-label="출발 안내">
+    <table>
+      <thead><tr><th>출발</th><th>열차</th><th>행선지</th><th>소요</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">14:20</td><td class="mono">KTX 101</td><td>부산</td><td class="mono">2h 38m</td></tr>
+        <tr><td class="mono">14:25</td><td class="mono">KTX 507</td><td>목포</td><td class="mono">2h 26m</td></tr>
+        <tr><td class="mono">14:31</td><td class="mono">KTX 823</td><td>강릉</td><td class="mono">1h 52m</td></tr>
+      </tbody>
+    </table>
+    <p class="note">시각은 예시예요. 소요 시간은 기준일의 실제 시간표에서 가져와요.</p>
+  </section>
+
+  <section class="feat">
+    <div class="text">
+      <p class="step mono">01</p>
+      <h2>시간을 정하면<br>도착역이 떠요</h2>
+      <p>집중할 시간을 고르면 그 언저리에 닿는 도착역이 노선도 위에 바로 나타나요. 역을 누르면 실제 열차 한 편과 좌석이 정해집니다. 갈아타기는 한 번까지, 환승 대기는 쉬는 시간이에요.</p>
+    </div>
+    <figure><img src="img/shot-1-sm.webp" srcset="img/shot-1-sm.webp 390w, img/shot-1.webp 780w" sizes="(min-width: 860px) 300px, min(300px, 76vw)"
+      width="780" height="1830" loading="lazy" alt="노선도에서 서울 → 부산 경로가 주황색으로 칠해지고, 아래에 「KTX 101 · 14:20 → 16:58」 과 승차하기 단추"></figure>
+  </section>
+
+  <section class="feat">
+    <div class="text">
+      <p class="step mono">02</p>
+      <h2>발차 차임이 울리면<br>집중 시작</h2>
+      <p>역 전광판에 열차가 뜨고, 차임이 울리면 출발합니다. 연출이 번거로우면 설정에서 끄고 바로 출발할 수 있어요.</p>
+    </div>
+    <figure><img src="img/shot-2-sm.webp" srcset="img/shot-2-sm.webp 390w, img/shot-2.webp 780w" sizes="(min-width: 860px) 300px, min(300px, 76vw)"
+      width="780" height="1830" loading="lazy" alt="LED 점 글자 전광판에 「14:20 KTX 101 부산 / 7호차 12A 곧 출발」"></figure>
+  </section>
+
+  <section class="feat">
+    <div class="text">
+      <p class="step mono">03</p>
+      <h2>창밖은 풍경,<br>숫자는 둘만</h2>
+      <p>승차 중에는 객실 창 하나와 남은 시간 · 다음 역만 보여요. 도착하면 알림이 한 번 옵니다.</p>
+    </div>
+    <figure><img src="img/shot-3-sm.webp" srcset="img/shot-3-sm.webp 390w, img/shot-3.webp 780w" sizes="(min-width: 860px) 300px, min(300px, 76vw)"
+      width="780" height="1830" loading="lazy" alt="객실 창밖의 들판, 남은 시간 01:46:08"></figure>
+  </section>
+
+  <section class="feat">
+    <div class="text">
+      <p class="step mono">04</p>
+      <h2>도착하면 승차권에<br>도장 하나</h2>
+      <p>다 탄 구간은 노선도에 칠해지고, 승차권에 날짜 도장이 찍혀요. 도착한 역에서 그대로 이어 탈 수 있어요.</p>
+    </div>
+    <figure><img src="img/shot-4-sm.webp" srcset="img/shot-4-sm.webp 390w, img/shot-4.webp 780w" sizes="(min-width: 860px) 300px, min(300px, 76vw)"
+      width="780" height="1830" loading="lazy" alt="「부산에 도착했어요」 — 서울 14:20 → 부산 16:58 승차권에 날짜 도장, 아래에 이번 달 칠한 구간 4 / 12"></figure>
+  </section>
+  <!-- 스크린샷은 확정 시안(t4) 이미지다. 구현 작업자의 실제 캡처가 나오면 img/shot-*.webp 를 교체한다. -->
+
+  <section class="plans" id="plans">
+    <h2>무료로 충분히, 더 멀리 가려면 이용권</h2>
+    <p class="lead-s">처음 켤 때 결제 화면을 띄우지 않고, 집중하는 동안에는 결제 권유도 광고도 없어요.</p>
+    <div class="cols">
+      <div>
+        <h3>무료</h3>
+        <ul>
+          <li>국내 고속철도 전체 노선 · 실제 시간표</li>
+          <li>승차 횟수 제한 없음, 갈아타기 한 번</li>
+          <li>기본 창밖 풍경 · 노선도 · 출발 연출</li>
+          <li>도착 승차권과 도장</li>
+          <li>최근 30일 기록</li>
+        </ul>
+      </div>
+      <div class="pro">
+        <h3>평생 이용권 <span class="tag mono">한 번 결제</span></h3>
+        <p class="pro-lead">한 번 사면 아래가 모두 계속 열려요.</p>
+        <ul>
+          <li>해외 고속철도 — 스페인 AVE · 독일 ICE · 프랑스 TGV · 파리–밀라노</li>
+          <li>창밖 풍경 묶음(계절 · 시간대 · 날씨)</li>
+          <li>주행음 갈래와 차내 안내 방송</li>
+          <li>전체 기록과 노선별 · 요일별 통계</li>
+          <li>승차권 꾸밈</li>
+        </ul>
+        <p class="note">같은 내용을 1년 단위로 쓰는 연 구독도 있어요. 가격은 Google Play 에 표시돼요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pair">
+    <div>
+      <h2>조용한 앱</h2>
+      <p>회원가입 · 광고 · 분석 도구 · 운영 서버가 없어요. 승차 기록은 모두 이 기기에만 남아요. 결제는 Google Play 가 처리해요.</p>
+      <p class="note"><a href="privacy.html">개인정보처리방침</a></p>
+    </div>
+    <div>
+      <h2>데이터 출처</h2>
+      <p>국내 열차 소요 시간은 국토교통부 TAGO 열차정보(공공데이터포털)를, 해외는 각 철도 회사가 공개한 시간표(GTFS)를 기준일 하나로 받아 넣었어요. 실제 운행 · 지연과 다를 수 있어요.</p>
+      <ul class="src">
+        <li>한국 — 국토교통부 TAGO 열차정보 API (<a href="https://www.data.go.kr/data/15098552/openapi.do">data.go.kr</a>)</li>
+        <li>스페인 — Renfe, CC BY 4.0</li>
+        <li>독일 — DELFI e.V. · GTFS.de, CC BY 4.0 (© OpenStreetMap contributors 포함)</li>
+        <li>프랑스 — SNCF, ODbL</li>
+        <li>파리–밀라노 — Trenitalia France, Licence Ouverte 2.0</li>
+      </ul>
+      <p class="note">집중열차는 코레일 · SR · 각 철도 회사와 관계없는 개인 개발 앱이에요. KTX 등 열차 이름은 각 회사의 상표예요.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p class="links"><a href="privacy.html">개인정보처리방침</a> · <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a> · <a href="en/" hreflang="en" lang="en">English</a></p>
+    <p>© 2026 집중열차. 이 페이지 글꼴: IBM Plex Sans KR · JetBrains Mono (Google Fonts, SIL Open Font License 1.1).</p>
+    <p>Google Play 및 Google Play 로고는 Google LLC 의 상표입니다.</p>
+  </footer>
+</div>
+</body>
+</html>
