@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Focus Train Privacy Policy</title>
-<meta name="description" content="Privacy policy of Focus Train (집중열차). No server, no account, no ads, no analytics. Your ride history stays on your device.">
+<meta name="description" content="Privacy policy of Focus Train (집중열차). No server, no account, no ads, no analytics. Your ride history is stored on your device and never sent to the developer.">
 <link rel="alternate" hreflang="ko" href="https://dev-fath.github.io/gicha-releases/privacy.html">
 <link rel="icon" href="../img/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -23,21 +23,26 @@
 </div>
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="date">Focus Train - 집중열차 (<code>io.github.devfath.gicha</code>) · Effective <span class="mono">2026-12-10</span></p>
-  <p class="summary">Focus Train has no server, no sign-up, no ads and no analytics. Your ride history is stored only on this device and is never sent to the developer.</p>
-  <p>The developer therefore collects no personal information. Only payments go through Google Play, and Google processes the information described under “Payments” below.</p>
+  <p class="date">Focus Train - 집중열차 (<code>io.github.devfath.gicha</code>) · Effective <span class="mono">2026-12-24</span></p>
+  <p class="summary">Focus Train has no server, no sign-up, no ads and no analytics. Your ride history is stored on this device and is never sent to the developer. If backup is turned on for your device, it is also included in the backup of your own Google Account.</p>
+  <p>The developer therefore collects no personal information. Payments and app updates go through Google Play, and Google processes the information described under “Payments” and “App updates” below.</p>
 
-  <h2>Stored only on your device</h2>
+  <h2>Stored on your device</h2>
   <ul>
-    <li>Ride history — date, departure and arrival stations, train and seat, focus time, whether you got off early</li>
-    <li>Route segments you have completed, arrival tickets and stamps</li>
-    <li>Settings — departure animation and sound on/off, chosen window scenery, etc.</li>
+    <li>Ride history — date, departure and arrival stations, train and seat, focus time, whether you got off early, the purpose you chose (including names you typed yourself)</li>
+    <li>The ride in progress, your booked ticket, bookings you did not ride (no-shows), travel course progress</li>
+    <li>Route segments you have completed, arrival tickets, stamps and the stickers you placed, photo cards you received</li>
+    <li>The trip shown on the home screen widget</li>
+    <li>Settings — departure animation and sound on/off, chosen window scenery, last departure station and seat, reminder time, etc.</li>
     <li>Whether you own a pass (result of the purchase check)</li>
   </ul>
-  <p>This data is deleted when you uninstall the app. The app makes no separate backup.</p>
+  <p>Uninstalling the app deletes this data from the device. Images you saved to your gallery and the backup described below remain.</p>
+
+  <h2>Backup and moving to a new device</h2>
+  <p>The history and settings above are included in Android’s automatic backup. If backup is turned on, your device uploads them to the backup space of your own Google Account (Google Drive) and restores them when you reinstall the app or move to a new device. The developer cannot see this backup. If you do not want it, you can turn backup off in your device settings. The backup is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
   <h2>Timetable data</h2>
-  <p>Timetables are downloaded when the app is built and bundled inside it. The app does not go online to look up trains, and the stations and routes you choose never leave the device.</p>
+  <p>Timetables are downloaded when the app is built and bundled inside it. The app does not go online to look up trains, and the stations and routes you choose are never sent to the developer.</p>
 
   <h2>Payments (Google Play)</h2>
   <ul>
@@ -47,17 +52,26 @@
     <li>You can cancel a subscription at any time in Google Play › Payments &amp; subscriptions.</li>
   </ul>
 
+  <h2>App updates (Google Play)</h2>
+  <p>When the departure screen opens, the app asks the Google Play Store app on your device whether a new version is available. Google processes information such as device details and the app version. A new version is downloaded only if you tap to get it and agree in the Google Play dialog.</p>
+
+  <h2>Saving and sharing images</h2>
+  <p>Travel record images, weekly postcards and completion certificates are saved to your gallery or sent to the app you pick only when you tap save or share. The images contain ride history such as a map, dates, distance and station names. After sharing, the policy of the receiving app applies.</p>
+
+  <h2>Announcements</h2>
+  <p>Announcements play recordings bundled in the app. For stations without a recording, the announcement text, which includes the station name, is passed to the text-to-speech (TTS) app on your device to be read aloud. A Korean voice stored on the device is used first; if there is none, that app’s default voice is used, which may go online depending on the app.</p>
+
   <h2>Permissions</h2>
   <ul>
-    <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — asked on your first ride, to show one notification at your arrival time. It is a scheduled local notification, not a push from a server. The app works without it.</li>
-    <li><b>Exact alarms</b> (<code>USE_EXACT_ALARM</code>; <code>SCHEDULE_EXACT_ALARM</code> on Android 12) — so the arrival notification shows on time when your focus session ends. It only schedules a time on the device and is not asked for separately. The daily reminder does not use it.</li>
-    <li><b>Run at startup</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — restores the arrival notification if you restart the phone during a ride.</li>
+    <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — shows the time left during a ride (also on the lock screen), notices before a stop while you are outside the app, your arrival, your booked train (10 minutes before departure and when it is time to board), and a daily reminder if you turn it on. Asked on your first ride, when you book, and when you turn on notifications in Settings. All of them are created on the device, not pushed from a server. The app works without it.</li>
+    <li><b>Exact alarms</b> (<code>USE_EXACT_ALARM</code>; <code>SCHEDULE_EXACT_ALARM</code> on Android 12) — shows arrival, before-stop and booking notifications on time and updates the home screen widget on time. You are not asked separately. The daily reminder does not use it.</li>
+    <li><b>Run at startup</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — restores scheduled notifications and the home screen widget after you restart the phone.</li>
     <li><b>Google Play billing</b> (<code>com.android.vending.BILLING</code>) — used only to buy a pass and to check purchases.</li>
-    <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — not used by the app itself. The Google Play Billing Library adds them so it can talk to Google to check purchases.</li>
-    <li><b>Vibration</b> (<code>VIBRATE</code>) — added by the notification library so the arrival notification can vibrate, depending on your device settings.</li>
-    <li>No location, contacts, camera, photos or microphone permissions.</li>
+    <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — not used by the app itself. The Google Play Billing Library adds them so it can talk to Google to check purchases and to improve the library.</li>
+    <li><b>Vibration</b> (<code>VIBRATE</code>) — added by the notification library so notifications can vibrate, depending on your device settings.</li>
+    <li>No location, contacts, camera, photos or microphone permissions. The app only saves images it made to your gallery and does not read your photos.</li>
   </ul>
-  <p>The app itself sends nothing over the internet. The only communication leaving the device is the purchase check above, carried out between Google and the Google Play Billing Library / Google Play Store app. Tapping the privacy policy or data source links in Settings opens your browser.</p>
+  <p>The app itself sends nothing over the internet. What can leave the device is what is described above: payments and purchase checks, update checks, your device’s backup, sharing you start yourself, and any communication by the text-to-speech app. The first three are handled by Google. Tapping the privacy policy, data source or photo source links opens your browser.</p>
 
   <h2>What we do not use</h2>
   <p>No ads, no sign-up or login, no server, no analytics, no crash reporting tools. We never sell or hand personal information to third parties.</p>
