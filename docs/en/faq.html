@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Focus Train FAQ</title>
+<meta name="description" content="Short answers about arrival notifications, sound, passes, refunds and moving your records.">
+<link rel="alternate" hreflang="ko" href="https://dev-fath.github.io/gicha-releases/faq.html">
+<link rel="icon" href="../img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>
+.doc details { border-bottom: 1px solid var(--line); }
+.doc summary { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; font-size: 16px; font-weight: 600; cursor: pointer; list-style: none; }
+.doc summary::-webkit-details-marker { display: none; }
+.doc summary::after { content: "+"; flex: none; color: var(--accent); font-family: var(--mono); font-weight: 400; }
+.doc details[open] summary::after { content: "−"; }
+.doc summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.doc h2 { margin-bottom: 0; }
+.doc details > :last-child { margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top">
+    <a class="brand" href="./" style="text-decoration:none"><img src="../img/icon.png" width="28" height="28" alt="">Focus Train</a>
+    <a class="lang" href="../faq.html" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</div>
+<main class="doc">
+  <h1>Questions and answers</h1>
+  <p class="date">For version <span class="mono">1.5.1</span> of the Android app.</p>
+
+  <h2>During a ride</h2>
+
+  <details id="alarm">
+    <summary>I didn’t get a notification when I arrived</summary>
+    <p>In the app’s Settings, check that “Arrival” is on. If you see “Notifications are off on this phone”, tap it and turn them on.</p>
+    <p>If you see “Your phone is putting this app to sleep” there, tap it and remove the battery limit. If you see neither and the notification is still late or missing, try this too.</p>
+    <ul>
+      <li>Samsung: Settings → Battery and device care → Battery → Background usage limits → Never sleeping apps → tap + to add the app. <a href="https://www.samsung.com/us/support/answer/ANS10003442/">Samsung’s guide</a></li>
+      <li>Xiaomi: in the phone’s settings for this app, set battery use to “No restrictions” and allow autostart.</li>
+    </ul>
+    <p class="note">Menu names vary a little by phone and version.</p>
+    <p>If it rings but you tend to miss it, turn on “Again if you miss it” in Settings. If you leave the alert there, it rings once more after 5 minutes.</p>
+  </details>
+
+  <details id="sound">
+    <summary>The sound stops when I turn the screen off</summary>
+    <p>That’s how it works for now. The train sound stops when you turn the screen off or leave the app, and starts again when you come back. Your ride keeps going, and you still get the arrival notification.</p>
+    <p>To keep listening, leave the app open. While “Keep the screen on during a ride” is on in Settings, the screen won’t turn off by itself. It is on from the start.</p>
+    <p>The sound also stops when you unplug your earphones. Tap the sound button to bring it back.</p>
+  </details>
+
+  <details id="other-apps">
+    <summary>Can I use other apps during a ride?</summary>
+    <p>Yes. Focus Train doesn’t block other apps, and using one doesn’t end your ride. Time keeps running, and you get a notification when you arrive.</p>
+  </details>
+
+  <details id="leave">
+    <summary>What happens if I get off early?</summary>
+    <p>The time you focused stays in your history. You get off at the last station where the train stopped, and continue from there next time. If it hadn’t stopped anywhere yet, you stay at the station you left.</p>
+    <p>Without a stop on the way, there is no stamp or photo card. A ride under one minute isn’t saved.</p>
+  </details>
+
+  <details id="timetable">
+    <summary>The times don’t match the real train</summary>
+    <p>The app uses a timetable stored inside it, so it doesn’t know about delays, extra trains or later changes. “Timetable for” in Settings shows the dates it covers.</p>
+    <p>The same stop can take a different time depending on when you leave. Trains stop at different stations and connect in different places.</p>
+    <p>Your focus time starts when you depart. This is not a real train ticket, so check the railway’s own times when you travel.</p>
+  </details>
+
+  <details id="no-show">
+    <summary>My booking became a no-show</summary>
+    <p>Trains don’t leave on their own. You need to board in the app, from 10 minutes before the booked time to 10 minutes after.</p>
+    <p>A no-show is only one line in your history. You don’t lose any focus time or stamps. If you can’t make it, change the time or cancel before the booked time.</p>
+  </details>
+
+  <h2>Passes</h2>
+
+  <details id="free">
+    <summary>What can I do for free?</summary>
+    <p>Rides in Korea are free up to 2 hours of focus, as many as you like. You can see your last 30 days of records. Older ones are not deleted.</p>
+    <p>Bookings are free up to 2 hours of focus too, and so are commuter tickets if each way is within 2 hours.</p>
+    <p>A pass opens rides over 2 hours, lines outside Korea, the seasons, other sounds and announcements, your full history and map, and all your stamps, photo cards and ticket stickers.</p>
+  </details>
+
+  <details id="locked">
+    <summary>Why are my photo cards and stamps locked?</summary>
+    <p>Getting them is free. Seeing everything you have collected needs a pass. Your latest photo card is always free to see.</p>
+    <p>Locked cards and stamps are not deleted. With a pass, you can see all the ones you already have.</p>
+    <p>You can try stickers on a ticket, but saving them needs a pass.</p>
+  </details>
+
+  <details id="restore">
+    <summary>I bought a pass, but it’s still locked</summary>
+    <p>Tap “Restore purchases” at the bottom of Settings. The Google account you paid with needs to be signed in to the Play Store.</p>
+    <p>If you see “Waiting for the payment to go through”, everything opens on its own once it does. If you see “Can’t reach the store right now”, check your internet connection and Play Store sign-in, then try again. If it’s still locked, tell us from “Send feedback” in Settings.</p>
+  </details>
+
+  <details id="refund">
+    <summary>How do I cancel or get a refund?</summary>
+    <p>Cancel a yearly subscription from “Manage subscription” in Settings. Deleting the app doesn’t cancel it. After you cancel, you keep the pass until the end of the period you paid for. A lifetime pass is a single payment, so there is nothing to cancel.</p>
+    <p>For a refund within 48 hours of buying, <a href="https://support.google.com/googleplay/answer/15574908?hl=en">ask Google Play</a>. After that, and within 7 days of paying, email your order number (it starts with <code>GPA.</code>) to <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a>.</p>
+    <p class="note">For the full terms and seller details, see <a href="refund.html">Refunds and seller</a>.</p>
+  </details>
+
+  <h2>Your phone and records</h2>
+
+  <details id="language">
+    <summary>How do I change the language?</summary>
+    <p>The app is in English and Korean. It starts in Korean on a Korean phone and in English on any other. You can change it in Settings under “Language”.</p>
+    <p>Announcements need a pass. They are in Korean, and at train stations in Korea you hear English after the Korean. You can turn that on or off with “English too” in Settings. There are no announcements on the subway.</p>
+  </details>
+
+  <details id="ktx">
+    <summary>What is KTX?</summary>
+    <p>It’s the name of a high-speed train in Korea. You see it next to a train number, such as KTX 211. Focus Train is not affiliated with the railway.</p>
+  </details>
+
+  <details id="new-phone">
+    <summary>How do I move my records to a new phone?</summary>
+    <p>On your old phone, make a file with “Export records” in Settings. On the new phone, open it with “Import records”. Records already on the new phone are kept.</p>
+    <p>A ride in progress and booked tickets don’t move. Your pass works on the new phone with the same Google account.</p>
+    <p>If <a href="https://support.google.com/android/answer/2819582?hl=en">Google backup</a> is on, your records may come back on their own. Rides after the last backup can be missing, so a file is the safer way.</p>
+  </details>
+
+  <details id="offline">
+    <summary>Does it work without internet?</summary>
+    <p>Yes. The timetables, scenery and sounds are inside the app. You need internet to buy or restore a pass.</p>
+    <p>With a yearly subscription, open the app while online at least once every 7 days. A lifetime pass keeps working offline.</p>
+  </details>
+
+  <details id="iphone">
+    <summary>Is there an iPhone app?</summary>
+    <p>For now, Focus Train is only on Android.</p>
+  </details>
+
+  <h2>Still have a question?</h2>
+  <p style="margin-top:14px">Use “Send feedback” in the app’s Settings, or email <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a>. Telling us your phone model helps.</p>
+  <p class="note"><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
