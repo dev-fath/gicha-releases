@@ -46,13 +46,13 @@
   <h2>Ride Together</h2>
   <p>This feature lets you ride the same train with people you know. It uses a server only after you choose it and agree to the terms. Riding alone does not use the server.</p>
   <ul>
-    <li><b>Kept on the server</b> — the trip (stations, train, departure time), seats, when each person boarded and got off, the last expression sent and its time, the room code, seats hidden after a report, a record of people removed from the room, and an irreversible hash of a random value made anew for each room</li>
-    <li><b>Never received</b> — name, contact details, account, device ID, advertising ID, text you write, photos or age. There are only seven fixed expressions.</li>
-    <li><b>Why</b> — to show people on the same train each other’s seat, boarding and leaving times and expressions. It is not used for anything else.</li>
+    <li><b>Kept on the server</b> — the trip (stations, train, departure time), seats, when each person boarded and got off, the status you choose (on a call, restroom, making coffee, eating, taking a break, away) and when you chose it, the room code, seats hidden after a report, a record of people removed from the room, and an irreversible hash of a random value made anew for each room</li>
+    <li><b>Never received</b> — name, contact details, account, device ID, advertising ID, text you write, photos or age. There are only six fixed statuses, shown only when you choose one.</li>
+    <li><b>Why</b> — to show people on the same train each other’s seat, boarding and leaving times and status. It is not used for anything else.</li>
     <li><b>Why we do not ask for separate consent</b> — riding together cannot work without this data, so it is used to provide the feature you asked for (Personal Information Protection Act of Korea, Article 15(1)4). Stopping too many requests protects the server (Article 15(1)6).</li>
-    <li><b>Who can see it</b> — anyone who has the code can see the trip, seats, boarding and leaving times and expressions. Please send the code only to people you know.</li>
+    <li><b>Who can see it</b> — anyone who has the code can see the trip, seats, boarding and leaving times and status. Please send the code only to people you know.</li>
     <li><b>Deletion</b> — the server deletes all of it automatically one day after arrival. For 30 days after deletion, the company that runs the server may still hold records from which the data could be restored.</li>
-    <li><b>Reports</b> — only the date, the reason chosen and the last expression from that seat are kept, for 90 days. Who reported whom is not kept. The 30 days after deletion apply here too.</li>
+    <li><b>Reports</b> — only the date and the reason chosen are kept, for 90 days. Who reported whom is not kept. The 30 days after deletion apply here too.</li>
     <li><b>IP address</b> — the developer does not store or log it. A blurred value that cannot be traced back to you is used briefly to stop too many requests. The company that runs the server handles IP addresses to process connections.</li>
     <li><b>Protection</b> — data is encrypted in transit and at rest. Only an irreversible hash of the random value is kept, and no usage logs are kept.</li>
   </ul>
