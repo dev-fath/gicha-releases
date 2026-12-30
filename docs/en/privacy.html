@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Focus Train Privacy Policy</title>
-<meta name="description" content="Privacy policy of Focus Train (집중열차). No server, no account, no ads, no analytics. Your ride history is stored on your device and never sent to the developer.">
+<meta name="description" content="Privacy policy of Focus Train (집중열차). No account, no ads, no analytics. Your ride history is stored on your device. Only when you use Ride Together are your trip and seat kept on a server for a short time.">
 <link rel="alternate" hreflang="ko" href="https://dev-fath.github.io/gicha-releases/privacy.html">
 <link rel="icon" href="../img/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
@@ -23,9 +23,9 @@
 </div>
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="date">Focus Train - 집중열차 (<code>io.github.devfath.gicha</code>) · Effective <span class="mono">2026-12-25</span></p>
-  <p class="summary">Focus Train has no server, no sign-up, no ads and no analytics. Your ride history is stored on this device and is never sent to the developer. If backup is turned on for your device, it is also included in the backup of your own Google Account.</p>
-  <p>The app therefore sends no personal information to the developer. The only things the developer can see are emails you send yourself (see “Sending feedback”) and sales records (see “Payments”). Payments and app updates go through Google Play, and Google processes the information described under “Payments” and “App updates” below.</p>
+  <p class="date">Focus Train - 집중열차 (<code>io.github.devfath.gicha</code>) · Effective <span class="mono">2026-12-30</span></p>
+  <p class="summary">Focus Train has no sign-up, no ads and no analytics. Your ride history is stored on this device and is not sent to the developer when you ride alone. If you choose Ride Together, your trip and seat are kept on a server and deleted one day after arrival. If backup is turned on for your device, it is also included in the backup of your own Google Account.</p>
+  <p>The app never asks for your name, contact details or an account. The only things the developer receives are what the Ride Together server keeps (see “Ride Together”), emails you send yourself (see “Sending feedback”) and sales records (see “Payments”). Payments and app updates go through Google Play, and Google processes the information described under “Payments” and “App updates” below.</p>
 
   <h2>Stored on your device</h2>
   <ul>
@@ -36,18 +36,47 @@
     <li>The trip shown on the home screen widget</li>
     <li>Settings — departure animation and sound on/off, chosen window scenery, last departure station and seat, reminder time, etc.</li>
     <li>Whether you own a pass (result of the purchase check)</li>
+    <li>If you use Ride Together — the current shared trip and the updates received, names you wrote on other seats, whether you agreed to the terms, and a random value that recognises you in this room</li>
   </ul>
   <p>Uninstalling the app deletes this data from the device. Images you saved to your gallery and the backup described below remain.</p>
 
   <h2>Backup and moving to a new device</h2>
-  <p>The history and settings above are included in Android’s automatic backup. Text you write yourself is included too. If backup is turned on, your device uploads them to the backup space of your own Google Account (Google Drive) and restores them when you reinstall the app or move to a new device. The developer cannot see this backup. If you do not want it, you can turn backup off in your device settings. The backup is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>The history and settings above are included in Android’s automatic backup. Text you write yourself is included too. If backup is turned on, your device uploads them to the backup space of your own Google Account (Google Drive) and restores them when you reinstall the app or move to a new device. The developer cannot see this backup. If you do not want it, you can turn backup off in your device settings. Names you wrote on other seats are never sent to the server, but they may be included in this backup while you are riding together. The random value for the room is not backed up. The backup is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>Ride Together</h2>
+  <p>This feature lets you ride the same train with other people. You can ride with people you know by sharing a code, or pick a public train from a list and ride with people you don’t know. It uses a server only after you choose it and agree to the terms. Riding alone does not use the server.</p>
+  <ul>
+    <li><b>Kept on the server</b> — the trip (stations, train, departure time), seats, when each person boarded and got off, the purpose you choose when boarding (focus, study, reading, work, meditation, rest or other), the status you choose (on a call, restroom, coffee break, eating, away) and when you chose it, the invite code, whether the train is public, seats hidden after a report, a record of people removed from the room, and an irreversible hash of a random value made anew for each room</li>
+    <li><b>Never received</b> — name, contact details, account, device ID, advertising ID, text you write, photos or age. Only preset purposes and statuses are sent. Your purpose is shown while you ride; a status is shown only when you choose one. A purpose you typed yourself is not sent and appears as “Focus”.</li>
+    <li><b>Why</b> — to show people on the same train each other’s seat, boarding and leaving times, purpose and status. It is not used for anything else.</li>
+    <li><b>Why we do not ask for separate consent</b> — riding together cannot work without this data, so it is used to provide the feature you asked for (Personal Information Protection Act of Korea, Article 15(1)4). Stopping too many requests protects the server (Article 15(1)6).</li>
+    <li><b>Who can see it</b> — on an invite-only train, anyone who has the code can see the trip, seats, boarding and leaving times, purpose and status. Please send the code only to people you know. For a public train, the departure time, route (including the train) and number of free seats appear on a list that anyone can see. Anyone can see which seats are taken and join, and people on board can see seats, boarding and leaving times, purpose and status. A train you open is listed only if you choose “Public”.</li>
+    <li><b>Viewing the list</b> — viewing the list sends nothing that identifies you. IP addresses are handled as described below.</li>
+    <li><b>Deletion</b> — the server deletes all of it automatically one day after arrival. A public train disappears from the list when it departs, and its entry is deleted from the server about a day later at the latest. For 30 days after deletion, the company that runs the server may still hold records from which the data could be restored.</li>
+    <li><b>Reports</b> — only the date and the reason chosen are kept, for 90 days. Who reported whom is not kept. The 30 days after deletion apply here too.</li>
+    <li><b>IP address</b> — the developer does not store or log it. A blurred value that cannot be traced back to you is used briefly to stop too many requests. The company that runs the server handles IP addresses to process connections.</li>
+    <li><b>Protection</b> — data is encrypted in transit and at rest. Only an irreversible hash of the random value is kept, and no usage logs are kept.</li>
+  </ul>
+  <p><b>Outsourcing and transfer outside Korea</b></p>
+  <ul>
+    <li><b>Legal basis</b> — Personal Information Protection Act of Korea, Article 26 and Article 28-8(1)3 (outsourcing and storage needed to provide the feature you asked for)</li>
+    <li><b>Company that receives the data</b> — Cloudflare, Inc. (101 Townsend St., San Francisco, CA 94107, USA · dpo@cloudflare.com). <a href="https://www.cloudflare.com/privacypolicy/">Privacy Policy</a> · <a href="https://www.cloudflare.com/gdpr/subprocessors/">its sub-processors</a></li>
+    <li><b>Work entrusted</b> — running the Ride Together server and storing its data</li>
+    <li><b>Data transferred</b> — what is “Kept on the server” above, reports, and the IP address used to connect</li>
+    <li><b>Country</b> — United States. What is “Kept on the server” and reports are stored only in the United States. Two things are also handled outside it: a Cloudflare location near you receives each request first and passes it on to the United States (this is also where your IP address is handled), and the number that identifies a room is also recorded outside the United States for billing and debugging.</li>
+    <li><b>When and how</b> — each time you use Ride Together, over an encrypted internet connection</li>
+    <li><b>Purpose and period</b> — only for the work entrusted, for the periods given under “Deletion” and “Reports” above</li>
+    <li><b>If you do not want this</b> — choose “혼자 탈게요” (ride alone) on the first screen, or do not use Ride Together, and nothing is transferred. Only Ride Together becomes unavailable; everything else works as before. Data already sent is deleted at the times above.</li>
+  </ul>
+  <p><b>Seeing or deleting your data</b></p>
+  <p>You can ask to see, correct or delete your data, or to stop its use. Write to the address under “Contact” with the date of the ride and the invite code (for a public train, the departure time, route and your seat), and we will answer within 10 days. The server holds no names or accounts, so if we cannot confirm that a seat is yours we may be unable to do what you ask. In that case we will tell you why.</p>
 
   <h2>Record file</h2>
   <p>When you tap 「기록 내보내기」 (export records) in Settings, the app puts your ride history, photo cards, travel courses, no-shows and chosen settings into one file. Purposes you typed and the lines on the back of your tickets are included. The ride in progress, your booked ticket, the trip shown on the widget and purchase information are not. The file goes only to the app or location you pick, never to the developer. After that, the policy of the receiving app applies.</p>
   <p>One copy of the file stays inside the app until your next export. The file is not encrypted, so be careful when you give it to someone else. 「기록 불러오기」 (import records) reads only the one file you choose.</p>
 
   <h2>Timetable data</h2>
-  <p>Timetables are downloaded when the app is built and bundled inside it. The app does not go online to look up trains, and the stations and routes you choose are never sent to the developer.</p>
+  <p>Timetables are downloaded when the app is built and bundled inside it. The app does not go online to look up trains, and the stations and routes you choose are sent to the server above only when you ride together.</p>
 
   <h2>Payments (Google Play)</h2>
   <ul>
@@ -68,29 +97,30 @@
 
   <h2>Permissions</h2>
   <ul>
-    <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — shows the time left during a ride (also on the lock screen), notices before a stop while you are outside the app, your arrival, your booked train (10 minutes before departure and when it is time to board), and a daily reminder if you turn it on. Asked on your first ride, when you book, and when you turn on notifications in Settings. All of them are created on the device, not pushed from a server. The app works without it.</li>
-    <li><b>Exact alarms</b> (<code>USE_EXACT_ALARM</code>; <code>SCHEDULE_EXACT_ALARM</code> on Android 12) — shows arrival, before-stop and booking notifications on time and updates the home screen widget on time. You are not asked separately. The daily reminder does not use it.</li>
+    <li><b>Notifications</b> (<code>POST_NOTIFICATIONS</code>) — shows the time left during a ride (also on the lock screen), notices before a stop while you are outside the app, your arrival, your booked train and the train you agreed to ride together (10 minutes before departure and when it is time to board), and a daily reminder if you turn it on. Asked on your first ride, when you book, when you first take a seat in Ride Together, and when you turn on notifications in Settings. All of them are created on the device, not pushed from a server. The app works without it.</li>
+    <li><b>Exact alarms</b> (<code>USE_EXACT_ALARM</code>; <code>SCHEDULE_EXACT_ALARM</code> on Android 12) — shows arrival, before-stop, booking and Ride Together notifications on time and updates the home screen widget on time. You are not asked separately. The daily reminder does not use it.</li>
     <li><b>Run at startup</b> (<code>RECEIVE_BOOT_COMPLETED</code>) — restores scheduled notifications and the home screen widget after you restart the phone.</li>
     <li><b>Google Play billing</b> (<code>com.android.vending.BILLING</code>) — used only to buy a pass and to check purchases.</li>
-    <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — not used by the app itself. The Google Play Billing Library adds them so it can talk to Google to check purchases and to improve the library.</li>
+    <li><b>Internet and network state</b> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) — used to talk to the server in Ride Together. The Google Play Billing Library also uses them to talk to Google to check purchases and to improve the library.</li>
     <li><b>Vibration</b> (<code>VIBRATE</code>) — added by the notification library so notifications can vibrate, depending on your device settings.</li>
     <li>No location, contacts, camera, photos or microphone permissions. The app only saves images it made to your gallery and does not read your photos.</li>
   </ul>
-  <p>The app itself sends nothing over the internet. What can leave the device is what is described above: payments and purchase checks, update checks, your device’s backup, sharing you start yourself, record files you export yourself, emails you send yourself, and any communication by the text-to-speech app. The first three are handled by Google. Tapping the privacy policy, data source or photo source links opens your browser.</p>
+  <p>Ride Together is the only feature in which the app itself sends anything over the internet. What else can leave the device is what is described above: payments and purchase checks, update checks, your device’s backup, sharing you start yourself, record files you export yourself, emails you send yourself, and any communication by the text-to-speech app. The first three are handled by Google. Tapping the privacy policy, data source or photo source links opens your browser.</p>
 
   <h2>What we do not use</h2>
-  <p>No ads, no sign-up or login, no server, no analytics, no crash reporting tools. We never sell or hand personal information to third parties.</p>
+  <p>No ads, no sign-up or login, no analytics, no crash reporting tools. We never sell personal information, and we do not hand it to other companies except the one that runs the Ride Together server.</p>
 
   <h2>Children</h2>
-  <p>The Focus Train app collects no personal information from anyone, of any age.</p>
+  <p>Riding alone collects no personal information from anyone, of any age. Ride Together is only for people aged 14 or over. You confirm this yourself once, and the answer is not sent to the server.</p>
 
   <h2>Changes</h2>
-  <p>If this policy changes (for example, if analytics is ever added), this page will be updated with a new effective date before the app update ships.</p>
+  <p>If this policy changes (for example, if more is kept on the server or analytics is ever added), this page will be updated with a new effective date before the app update ships.</p>
 
   <h2>Sending feedback</h2>
   <p>When you tap 「의견 보내기」 (send feedback) in Settings, a new email opens in your mail app. It already contains the app version and Android version, which you can see and delete before sending. If the app has run into errors, the email also lists up to five recent ones: the time, app version, screen name, what the app was doing, error type, location in the code, and how many times it happened. This list stays on your phone and leaves it only if you send the email yourself. If you send it, the developer receives your email address and what you wrote. They are used only to reply and to improve the app, and are deleted if you ask.</p>
 
   <h2>Contact</h2>
+  <p>Privacy contact: Focus Train Privacy (집중열차 개인정보 담당)</p>
   <p>Questions: <a href="mailto:fath.dev.777@gmail.com">fath.dev.777@gmail.com</a></p>
 </main>
 </body>
